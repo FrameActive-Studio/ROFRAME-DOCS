@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Development workflow | RoFrame</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Development workflow | RoFrame"><meta data-rh="true" name="description" content="Boundaries"><meta data-rh="true" property="og:description" content="Boundaries"><link data-rh="true" rel="canonical" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/" hreflang="en"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Development workflow","item":"https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT"}]}</script><link rel="stylesheet" href="/ROFRAME-DOCS/assets/css/styles.037af5bc.css">
-<script src="/ROFRAME-DOCS/assets/js/runtime~main.dac12b3a.js" defer="defer"></script>
+<script src="/ROFRAME-DOCS/assets/js/runtime~main.d894ee6e.js" defer="defer"></script>
 <script src="/ROFRAME-DOCS/assets/js/main.0d6457c4.js" defer="defer"></script>
 </head>
 <body>
@@ -94,10 +94,86 @@ See <a class="" href="/ROFRAME-DOCS/DEMO/"><code>DEMO.md</code></a> for the comp
 
 
 
-<table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td><code>npm run build</code></td><td>Compile runtime TypeScript to Luau and build the Node.js CLI.</td></tr><tr><td><code>npm run build:place</code></td><td>Compile and create <code>build/ROFRAME.rbxlx</code>.</td></tr><tr><td><code>npm run watch</code></td><td>Recompile when TypeScript files change.</td></tr><tr><td><code>npm run serve</code></td><td>Start Rojo for Roblox Studio.</td></tr><tr><td><code>npm run docs:start</code></td><td>Serve the documentation at <code>http://localhost:3000</code> with live reload.</td></tr><tr><td><code>npm run docs:build</code></td><td>Build the documentation and validate internal links.</td></tr><tr><td><code>npm run docs:serve</code></td><td>Preview the built documentation locally.</td></tr><tr><td><code>npm run typecheck</code></td><td>Check Roblox source and Node-based tests.</td></tr><tr><td><code>npm run lint</code></td><td>Run strict ESLint rules over source and tests.</td></tr><tr><td><code>npm test</code></td><td>Run foundation, kernel, Component, Networking, Store, persistence, UI, Core utility, Platform service, Module system, DeveloperTools, and type-contract tests.</td></tr><tr><td><code>npm run test:cli</code></td><td>Build and test the CLI with temporary projects and an offline package installation.</td></tr><tr><td><code>npm run check</code></td><td>Build packages/demo, lint, typecheck, test, validate graph/packs and build the Rojo place.</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td><code>npm run build</code></td><td>Compile runtime TypeScript to Luau and build the Node.js CLI.</td></tr><tr><td><code>npm run build:place</code></td><td>Compile and create <code>build/ROFRAME.rbxlx</code>.</td></tr><tr><td><code>npm run watch</code></td><td>Recompile when TypeScript files change.</td></tr><tr><td><code>npm run serve</code></td><td>Start Rojo for Roblox Studio.</td></tr><tr><td><code>npm run docs:start</code></td><td>Serve the documentation at <code>http://localhost:3000</code> with live reload.</td></tr><tr><td><code>npm run docs:build</code></td><td>Build the documentation and validate internal links.</td></tr><tr><td><code>npm run docs:serve</code></td><td>Preview the built documentation locally.</td></tr><tr><td><code>npm run typecheck</code></td><td>Check Roblox source and Node-based tests.</td></tr><tr><td><code>npm run lint</code></td><td>Run strict ESLint rules over source and tests.</td></tr><tr><td><code>npm test</code></td><td>Build and run all Node suites with <code>npm run test:unit</code>.</td></tr><tr><td><code>npm run test:unit</code></td><td>Run Core, demo, tooling, Animator, CLI and Cartoon UI web tests after a build.</td></tr><tr><td><code>npm run test:animator</code></td><td>Run Animator sequence and validation tests. The type contracts run in <code>npm run typecheck</code>.</td></tr><tr><td><code>npm run test:luau</code></td><td>Run compiled Core specs in Lune after <code>npm run build</code>.</td></tr><tr><td><code>npm run test:cli</code></td><td>Build and test the CLI with temporary projects and an offline package installation.</td></tr><tr><td><code>npm run check</code></td><td>Build packages/demo, lint, typecheck, test, validate graph/packs and build the Rojo place.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="first-setup">First setup<a href="#first-setup" class="hash-link" aria-label="Direct link to First setup" title="Direct link to First setup" translate="no">​</a></h2>
 <div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:rgb(255, 252, 242);--prism-background-color:rgb(23, 42, 68)"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:rgb(255, 252, 242);background-color:rgb(23, 42, 68)"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:rgb(255, 252, 242)"><span class="token plain">rokit </span><span class="token function" style="color:rgb(51, 162, 247)">install</span><span class="token plain"></span><br></div><div class="token-line" style="color:rgb(255, 252, 242)"><span class="token plain"></span><span class="token function" style="color:rgb(51, 162, 247)">npm</span><span class="token plain"> ci</span><br></div><div class="token-line" style="color:rgb(255, 252, 242)"><span class="token plain">rojo plugin </span><span class="token function" style="color:rgb(51, 162, 247)">install</span><br></div></code></pre></div></div>
 <p>For day-to-day development, keep <code>npm run watch</code> and <code>npm run serve</code> running in separate terminals, then connect the Rojo plugin in Roblox Studio.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tests-that-need-studio">Tests that need Studio<a href="#tests-that-need-studio" class="hash-link" aria-label="Direct link to Tests that need Studio" title="Direct link to Tests that need Studio" translate="no">​</a></h2>
+<p>CI runs the Node and Lune suites. Run these additional checks manually from the repository root.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="core">Core<a href="#core" class="hash-link" aria-label="Direct link to Core" title="Direct link to Core" translate="no">​</a></h3>
+<p>Run <code>npm run build</code>, open one Studio window on the start page and run
+<code>node tests/studio/run.mjs</code>. Set <code>ROBLOX_STUDIO_MCP</code> to the Studio MCP server
+path outside macOS. The runner starts a client and server and runs these files
+under <code>tests/studio/src/suites/</code> with both immediate and deferred signals.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>File</th><th>What it checks</th></tr></thead><tbody><tr><td><code>components.luau</code></td><td>Tag changes, startup failures and cleanup during lifecycle hooks.</td></tr><tr><td><code>stores.luau</code></td><td>Commit order, yielding subscribers and asynchronous actions.</td></tr><tr><td><code>network.luau</code></td><td>Remote requests, rate limits, store loading and player removal.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="animator">Animator<a href="#animator" class="hash-link" aria-label="Direct link to Animator" title="Direct link to Animator" translate="no">​</a></h3>
+<p>Run <code>npm run test:luau:prepare --workspace @frameactive-studio/animator</code>.
+Paste the generated <code>packages/animator/test-out/phase1.spec.luau</code> into the
+Studio Command Bar and run it. The bundle includes the compiled modules needed
+by <code>packages/animator/tests/phase1.spec.luau</code> to check sequence validation and compilation.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="cartoon-ui">Cartoon UI<a href="#cartoon-ui" class="hash-link" aria-label="Direct link to Cartoon UI" title="Direct link to Cartoon UI" translate="no">​</a></h3>
+<p>Run <code>npm run storybook:build</code>, open <code>build/CartoonUIStorybook.rbxlx</code> in Studio
+and press Play. In the client Command Bar, run the contents of each file
+under <code>packages/cartoon-ui/tests/</code> separately.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>File</th><th>What it checks</th></tr></thead><tbody><tr><td><code>native-input-selection.luau</code></td><td>Text selection when cursor and text updates arrive out of order.</td></tr><tr><td><code>native-leaderboard.luau</code></td><td>World leaderboard visibility, refresh timing and cleanup.</td></tr><tr><td><code>native-menu-focus.luau</code></td><td>Menu navigation and focus changes.</td></tr><tr><td><code>native-slider-focus.luau</code></td><td>Pointer dragging and controller focus on sliders.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="documentation-website">Documentation website<a href="#documentation-website" class="hash-link" aria-label="Direct link to Documentation website" title="Direct link to Documentation website" translate="no">​</a></h2>
 <p>The Docusaurus configuration lives in <code>website/</code> and reads the existing Markdown
 files directly from <code>docs/</code>. The sidebar in <code>website/sidebars.js</code> follows the
@@ -244,6 +320,6 @@ for standalone installation. It does not produce Luau or use Rojo.</p>
 <code>website/.docusaurus/</code>; both are ignored by Git.</p>
 <p>TypeDoc writes generated API pages and sidebar data to <code>docs/api/</code>, also ignored
 by Git.</p>
-<p>If Studio cannot connect, verify that <code>npm run build</code> succeeds first, then confirm that no other process is using Rojo&#x27;s default port <code>34872</code>.</p></div></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--prev" href="/ROFRAME-DOCS/getting-started/quick-start/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Quick Start</div></div></div></a><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--next" href="/ROFRAME-DOCS/CLI/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">CLI</div></div></div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#boundaries" class="table-of-contents__link toc-highlight">Boundaries</a></li><li><a href="#commands" class="table-of-contents__link toc-highlight">Commands</a></li><li><a href="#first-setup" class="table-of-contents__link toc-highlight">First setup</a></li><li><a href="#documentation-website" class="table-of-contents__link toc-highlight">Documentation website</a><ul><li><a href="#cartoon-ui-through-swizzling" class="table-of-contents__link toc-highlight">Cartoon UI through swizzling</a></li></ul></li><li><a href="#publishing-documentation" class="table-of-contents__link toc-highlight">Publishing documentation</a></li><li><a href="#api-documentation" class="table-of-contents__link toc-highlight">API documentation</a></li><li><a href="#generated-output" class="table-of-contents__link toc-highlight">Generated output</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">RoFrame — TypeScript-first Roblox framework</div></div></div></footer></div></div>
+<p>If Studio cannot connect, verify that <code>npm run build</code> succeeds first, then confirm that no other process is using Rojo&#x27;s default port <code>34872</code>.</p></div></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--prev" href="/ROFRAME-DOCS/getting-started/quick-start/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Quick Start</div></div></div></a><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--next" href="/ROFRAME-DOCS/CLI/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">CLI</div></div></div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#boundaries" class="table-of-contents__link toc-highlight">Boundaries</a></li><li><a href="#commands" class="table-of-contents__link toc-highlight">Commands</a></li><li><a href="#first-setup" class="table-of-contents__link toc-highlight">First setup</a></li><li><a href="#tests-that-need-studio" class="table-of-contents__link toc-highlight">Tests that need Studio</a><ul><li><a href="#core" class="table-of-contents__link toc-highlight">Core</a></li><li><a href="#animator" class="table-of-contents__link toc-highlight">Animator</a></li><li><a href="#cartoon-ui" class="table-of-contents__link toc-highlight">Cartoon UI</a></li></ul></li><li><a href="#documentation-website" class="table-of-contents__link toc-highlight">Documentation website</a><ul><li><a href="#cartoon-ui-through-swizzling" class="table-of-contents__link toc-highlight">Cartoon UI through swizzling</a></li></ul></li><li><a href="#publishing-documentation" class="table-of-contents__link toc-highlight">Publishing documentation</a></li><li><a href="#api-documentation" class="table-of-contents__link toc-highlight">API documentation</a></li><li><a href="#generated-output" class="table-of-contents__link toc-highlight">Generated output</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">RoFrame — TypeScript-first Roblox framework</div></div></div></footer></div></div>
 </body>
 </html>

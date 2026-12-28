@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Development workflow | RoFrame</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Development workflow | RoFrame"><meta data-rh="true" name="description" content="Boundaries"><meta data-rh="true" property="og:description" content="Boundaries"><link data-rh="true" rel="canonical" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/" hreflang="en"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Development workflow","item":"https://frameactive-studio.github.io/ROFRAME-DOCS/DEVELOPMENT"}]}</script><link rel="stylesheet" href="/ROFRAME-DOCS/assets/css/styles.037af5bc.css">
-<script src="/ROFRAME-DOCS/assets/js/runtime~main.f9f7300e.js" defer="defer"></script>
+<script src="/ROFRAME-DOCS/assets/js/runtime~main.1c8e8bbc.js" defer="defer"></script>
 <script src="/ROFRAME-DOCS/assets/js/main.b9cb3978.js" defer="defer"></script>
 </head>
 <body>
@@ -138,7 +138,19 @@ under <code>tests/studio/src/suites/</code> with both immediate and deferred sig
 
 
 
-<table><thead><tr><th>File</th><th>What it checks</th></tr></thead><tbody><tr><td><code>components.luau</code></td><td>Tag changes, startup failures and cleanup during lifecycle hooks.</td></tr><tr><td><code>stores.luau</code></td><td>Commit order, yielding subscribers and asynchronous actions.</td></tr><tr><td><code>network.luau</code></td><td>Remote requests, rate limits, store loading and player removal.</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>File</th><th>What it checks</th></tr></thead><tbody><tr><td><code>components.luau</code></td><td>Tag changes, startup failures and cleanup during lifecycle hooks.</td></tr><tr><td><code>stores.luau</code></td><td>Commit order, yielding subscribers and asynchronous actions.</td></tr><tr><td><code>persistence.luau</code></td><td>Parallel saves and the shutdown deadline with simulated storage.</td></tr><tr><td><code>lifecycle.luau</code></td><td>Time limits of lifecycle hooks and profile releases.</td></tr><tr><td><code>validators.luau</code></td><td>Engine values, lists and optional arguments sent over a real remote.</td></tr><tr><td><code>network.luau</code></td><td>Remote requests, rate limits, store loading and player removal.</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="animator">Animator<a href="#animator" class="hash-link" aria-label="Direct link to Animator" title="Direct link to Animator" translate="no">​</a></h3>
 <p>Run <code>npm run test:luau:prepare --workspace @frameactive-studio/animator</code>.
 Paste the generated <code>packages/animator/test-out/phase1.spec.luau</code> into the

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Variable: validators | RoFrame</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/variables/validators/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Variable: validators | RoFrame"><meta data-rh="true" name="description" content="const validators: object"><meta data-rh="true" property="og:description" content="const validators: object"><link data-rh="true" rel="canonical" href="https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/variables/validators/"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/variables/validators/" hreflang="en"><link data-rh="true" rel="alternate" href="https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/variables/validators/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Core","item":"https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/"},{"@type":"ListItem","position":2,"name":"validators","item":"https://frameactive-studio.github.io/ROFRAME-DOCS/api/Core/variables/validators"}]}</script><link rel="stylesheet" href="/ROFRAME-DOCS/assets/css/styles.037af5bc.css">
-<script src="/ROFRAME-DOCS/assets/js/runtime~main.d894ee6e.js" defer="defer"></script>
+<script src="/ROFRAME-DOCS/assets/js/runtime~main.f96a4369.js" defer="defer"></script>
 <script src="/ROFRAME-DOCS/assets/js/main.0d6457c4.js" defer="defer"></script>
 </head>
 <body>
@@ -15,50 +15,115 @@
 <blockquote>
 <p><code>const</code> <strong>validators</strong>: <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/FrameActive-Studio/ROFRAME/blob/6a505def762f09121e23ec34b581266f6819f0b7/packages/core/src/core/validators.ts#L133" target="_blank" rel="noopener noreferrer" class="">core/src/core/validators.ts:133</a></p>
+<p>Defined in: <a href="https://github.com/FrameActive-Studio/ROFRAME/blob/026d7bc92ac2a282deaf36641eda3c86f2319216/packages/core/src/core/validators.ts#L86" target="_blank" rel="noopener noreferrer" class="">core/src/core/validators.ts:86</a></p>
 <p>Small composable validator set for untrusted network boundaries.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-declaration">Type Declaration<a href="#type-declaration" class="hash-link" aria-label="Direct link to Type Declaration" title="Direct link to Type Declaration" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="array">array<a href="#array" class="hash-link" aria-label="Direct link to array" title="Direct link to array" translate="no">​</a></h3>
+<blockquote>
+<p><strong>array</strong>: &lt;<code>T</code>&gt;(<code>item</code>, <code>options</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>[]&gt;</p>
+</blockquote>
+<p>Accepts a list of <code>min</code> to <code>max</code> items without gaps or other keys, and returns a new one.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters">Type Parameters<a href="#type-parameters" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t">T<a href="#t" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
+<p><code>T</code> <em>extends</em> <code>defined</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="item">item<a href="#item" class="hash-link" aria-label="Direct link to item" title="Direct link to item" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="options">options<a href="#options" class="hash-link" aria-label="Direct link to options" title="Direct link to options" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="max">max<a href="#max" class="hash-link" aria-label="Direct link to max" title="Direct link to max" translate="no">​</a></h6>
+<p><code>number</code></p>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="min">min?<a href="#min" class="hash-link" aria-label="Direct link to min?" title="Direct link to min?" translate="no">​</a></h6>
+<p><code>number</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns">Returns<a href="#returns" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>[]&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="boolean">boolean<a href="#boolean" class="hash-link" aria-label="Direct link to boolean" title="Direct link to boolean" translate="no">​</a></h3>
 <blockquote>
 <p><strong>boolean</strong>: <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>boolean</code>&gt; = <code>booleanValidator</code></p>
 </blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="cframe">cframe<a href="#cframe" class="hash-link" aria-label="Direct link to cframe" title="Direct link to cframe" translate="no">​</a></h3>
+<blockquote>
+<p><strong>cframe</strong>: <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>CFrame</code>&gt;</p>
+</blockquote>
+<p>Accepts a <code>CFrame</code> whose position and rotation are all finite.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="custom">custom<a href="#custom" class="hash-link" aria-label="Direct link to custom" title="Direct link to custom" translate="no">​</a></h3>
 <blockquote>
 <p><strong>custom</strong>: &lt;<code>T</code>&gt;(<code>predicate</code>, <code>issue</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters">Type Parameters<a href="#type-parameters" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
-<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t">T<a href="#t" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-1">Type Parameters<a href="#type-parameters-1" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t-1">T<a href="#t-1" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
 <p><code>T</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-1">Parameters<a href="#parameters-1" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="predicate">predicate<a href="#predicate" class="hash-link" aria-label="Direct link to predicate" title="Direct link to predicate" translate="no">​</a></h5>
 <p>(<code>value</code>) =&gt; <code>value is T</code></p>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="issue">issue?<a href="#issue" class="hash-link" aria-label="Direct link to issue?" title="Direct link to issue?" translate="no">​</a></h5>
 <p><code>string</code> = <code>&quot;value is invalid&quot;</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns">Returns<a href="#returns" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-1">Returns<a href="#returns-1" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
 <p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="enumitem">enumItem<a href="#enumitem" class="hash-link" aria-label="Direct link to enumItem" title="Direct link to enumItem" translate="no">​</a></h3>
+<blockquote>
+<p><strong>enumItem</strong>: &lt;<code>TItem</code>&gt;(<code>enumType</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TItem</code>&gt;</p>
+</blockquote>
+<p>Accepts an item of this enum. A number or a name is not converted.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-2">Type Parameters<a href="#type-parameters-2" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="titem">TItem<a href="#titem" class="hash-link" aria-label="Direct link to TItem" title="Direct link to TItem" translate="no">​</a></h5>
+<p><code>TItem</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-2">Parameters<a href="#parameters-2" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="enumtype">enumType<a href="#enumtype" class="hash-link" aria-label="Direct link to enumType" title="Direct link to enumType" translate="no">​</a></h5>
+<p><code>EnumOf</code>&lt;<code>TItem</code>&gt;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-2">Returns<a href="#returns-2" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TItem</code>&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="instance">instance<a href="#instance" class="hash-link" aria-label="Direct link to instance" title="Direct link to instance" translate="no">​</a></h3>
+<blockquote>
+<p><strong>instance</strong>: &lt;<code>TClass</code>&gt;(<code>className</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>Instances</code>[<code>TClass</code>]&gt;</p>
+</blockquote>
+<p>Accepts an Instance of this class or of a class that inherits from it.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-3">Type Parameters<a href="#type-parameters-3" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tclass">TClass<a href="#tclass" class="hash-link" aria-label="Direct link to TClass" title="Direct link to TClass" translate="no">​</a></h5>
+<p><code>TClass</code> <em>extends</em> keyof <code>Instances</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-3">Parameters<a href="#parameters-3" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="classname">className<a href="#classname" class="hash-link" aria-label="Direct link to className" title="Direct link to className" translate="no">​</a></h5>
+<p><code>TClass</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-3">Returns<a href="#returns-3" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>Instances</code>[<code>TClass</code>]&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="integerrange">integerRange<a href="#integerrange" class="hash-link" aria-label="Direct link to integerRange" title="Direct link to integerRange" translate="no">​</a></h3>
 <blockquote>
 <p><strong>integerRange</strong>: (<code>minimum</code>, <code>maximum</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>number</code>&gt;</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-1">Parameters<a href="#parameters-1" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-4">Parameters<a href="#parameters-4" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="minimum">minimum<a href="#minimum" class="hash-link" aria-label="Direct link to minimum" title="Direct link to minimum" translate="no">​</a></h5>
 <p><code>number</code></p>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="maximum">maximum<a href="#maximum" class="hash-link" aria-label="Direct link to maximum" title="Direct link to maximum" translate="no">​</a></h5>
 <p><code>number</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-1">Returns<a href="#returns-1" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-4">Returns<a href="#returns-4" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
 <p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>number</code>&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="literal">literal<a href="#literal" class="hash-link" aria-label="Direct link to literal" title="Direct link to literal" translate="no">​</a></h3>
 <blockquote>
 <p><strong>literal</strong>: &lt;<code>T</code>&gt;(<code>expected</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-1">Type Parameters<a href="#type-parameters-1" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
-<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t-1">T<a href="#t-1" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-4">Type Parameters<a href="#type-parameters-4" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t-2">T<a href="#t-2" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
 <p><code>T</code> <em>extends</em> <code>string</code> | <code>number</code> | <code>boolean</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-2">Parameters<a href="#parameters-2" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-5">Parameters<a href="#parameters-5" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="expected">expected<a href="#expected" class="hash-link" aria-label="Direct link to expected" title="Direct link to expected" translate="no">​</a></h5>
 <p><code>T</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-2">Returns<a href="#returns-2" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-5">Returns<a href="#returns-5" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
 <p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="maxbytes">maxBytes<a href="#maxbytes" class="hash-link" aria-label="Direct link to maxBytes" title="Direct link to maxBytes" translate="no">​</a></h3>
+<blockquote>
+<p><strong>maxBytes</strong>: &lt;<code>TValidator</code>&gt;(<code>limit</code>, <code>validator</code>) =&gt; <code>SameOptionality</code>&lt;<code>TValidator</code>, <code>ValidatorOutput</code>&lt;<code>TValidator</code>&gt;&gt;</p>
+</blockquote>
+<p>Refuses a value whose estimated size exceeds the limit, before the inner validator runs. The estimate is a protection
+against abuse, not the exact size of a remote message. Types without a known size are refused.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-5">Type Parameters<a href="#type-parameters-5" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalidator">TValidator<a href="#tvalidator" class="hash-link" aria-label="Direct link to TValidator" title="Direct link to TValidator" translate="no">​</a></h5>
+<p><code>TValidator</code> <em>extends</em> <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>unknown</code>&gt;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-6">Parameters<a href="#parameters-6" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="limit">limit<a href="#limit" class="hash-link" aria-label="Direct link to limit" title="Direct link to limit" translate="no">​</a></h5>
+<p><code>number</code></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="validator">validator<a href="#validator" class="hash-link" aria-label="Direct link to validator" title="Direct link to validator" translate="no">​</a></h5>
+<p><code>TValidator</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-6">Returns<a href="#returns-6" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><code>SameOptionality</code>&lt;<code>TValidator</code>, <code>ValidatorOutput</code>&lt;<code>TValidator</code>&gt;&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="number">number<a href="#number" class="hash-link" aria-label="Direct link to number" title="Direct link to number" translate="no">​</a></h3>
 <blockquote>
 <p><strong>number</strong>: <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>number</code>&gt; = <code>numberValidator</code></p>
@@ -67,13 +132,63 @@
 <blockquote>
 <p><strong>numberRange</strong>: (<code>minimum</code>, <code>maximum</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>number</code>&gt;</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-3">Parameters<a href="#parameters-3" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-7">Parameters<a href="#parameters-7" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="minimum-1">minimum<a href="#minimum-1" class="hash-link" aria-label="Direct link to minimum" title="Direct link to minimum" translate="no">​</a></h5>
 <p><code>number</code></p>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="maximum-1">maximum<a href="#maximum-1" class="hash-link" aria-label="Direct link to maximum" title="Direct link to maximum" translate="no">​</a></h5>
 <p><code>number</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-3">Returns<a href="#returns-3" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-7">Returns<a href="#returns-7" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
 <p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>number</code>&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="object">object<a href="#object" class="hash-link" aria-label="Direct link to object" title="Direct link to object" translate="no">​</a></h3>
+<blockquote>
+<p><strong>object</strong>: &lt;<code>TShape</code>&gt;(<code>shape</code>, <code>options?</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>Merge</code>&lt;{ -readonly [TKey in string | number | symbol]: ValidatorOutput&lt;TShape[TKey]&gt; } &amp; { -readonly [TKey in string | number | symbol]?: ValidatorOutput&lt;TShape[TKey]&gt; }&gt;&gt;</p>
+</blockquote>
+<p>Accepts a table with these keys and returns a new one. Other keys are refused, or dropped with <code>&quot;strip&quot;</code>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-6">Type Parameters<a href="#type-parameters-6" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tshape">TShape<a href="#tshape" class="hash-link" aria-label="Direct link to TShape" title="Direct link to TShape" translate="no">​</a></h5>
+<p><code>TShape</code> <em>extends</em> <code>Readonly</code>&lt;<code>Record</code>&lt;<code>string</code>, <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>unknown</code>&gt;&gt;&gt;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-8">Parameters<a href="#parameters-8" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="shape">shape<a href="#shape" class="hash-link" aria-label="Direct link to shape" title="Direct link to shape" translate="no">​</a></h5>
+<p><code>TShape</code></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="options-1">options?<a href="#options-1" class="hash-link" aria-label="Direct link to options?" title="Direct link to options?" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="unknownkeys">unknownKeys?<a href="#unknownkeys" class="hash-link" aria-label="Direct link to unknownKeys?" title="Direct link to unknownKeys?" translate="no">​</a></h6>
+<p><code>&quot;strip&quot;</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-8">Returns<a href="#returns-8" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>Merge</code>&lt;{ -readonly [TKey in string | number | symbol]: ValidatorOutput&lt;TShape[TKey]&gt; } &amp; { -readonly [TKey in string | number | symbol]?: ValidatorOutput&lt;TShape[TKey]&gt; }&gt;&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="optional">optional<a href="#optional" class="hash-link" aria-label="Direct link to optional" title="Direct link to optional" translate="no">​</a></h3>
+<blockquote>
+<p><strong>optional</strong>: &lt;<code>T</code>&gt;(<code>validator</code>) =&gt; <code>OptionalValidator</code>&lt;<code>T</code>&gt;</p>
+</blockquote>
+<p>Accepts <code>undefined</code> as well. In a tuple it is allowed only at the end.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-7">Type Parameters<a href="#type-parameters-7" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="t-3">T<a href="#t-3" class="hash-link" aria-label="Direct link to T" title="Direct link to T" translate="no">​</a></h5>
+<p><code>T</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-9">Parameters<a href="#parameters-9" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="validator-1">validator<a href="#validator-1" class="hash-link" aria-label="Direct link to validator" title="Direct link to validator" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>T</code>&gt;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-9">Returns<a href="#returns-9" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><code>OptionalValidator</code>&lt;<code>T</code>&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="record">record<a href="#record" class="hash-link" aria-label="Direct link to record" title="Direct link to record" translate="no">​</a></h3>
+<blockquote>
+<p><strong>record</strong>: &lt;<code>TKey</code>, <code>TValue</code>&gt;(<code>keyValidator</code>, <code>valueValidator</code>, <code>options</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>RecordOutput</code>&lt;<code>TKey</code>, <code>TValue</code>&gt;&gt;</p>
+</blockquote>
+<p>Accepts a table with up to <code>max</code> text keys that the client chooses, and returns a new one with the keys that the key
+validator returns. Named keys can be missing.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-8">Type Parameters<a href="#type-parameters-8" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tkey">TKey<a href="#tkey" class="hash-link" aria-label="Direct link to TKey" title="Direct link to TKey" translate="no">​</a></h5>
+<p><code>TKey</code> <em>extends</em> <code>string</code></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalue">TValue<a href="#tvalue" class="hash-link" aria-label="Direct link to TValue" title="Direct link to TValue" translate="no">​</a></h5>
+<p><code>TValue</code> <em>extends</em> <code>defined</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-10">Parameters<a href="#parameters-10" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="keyvalidator">keyValidator<a href="#keyvalidator" class="hash-link" aria-label="Direct link to keyValidator" title="Direct link to keyValidator" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TKey</code>&gt;</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="valuevalidator">valueValidator<a href="#valuevalidator" class="hash-link" aria-label="Direct link to valueValidator" title="Direct link to valueValidator" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TValue</code>&gt;</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="options-2">options<a href="#options-2" class="hash-link" aria-label="Direct link to options" title="Direct link to options" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="max-1">max<a href="#max-1" class="hash-link" aria-label="Direct link to max" title="Direct link to max" translate="no">​</a></h6>
+<p><code>number</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-10">Returns<a href="#returns-10" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>RecordOutput</code>&lt;<code>TKey</code>, <code>TValue</code>&gt;&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="string">string<a href="#string" class="hash-link" aria-label="Direct link to string" title="Direct link to string" translate="no">​</a></h3>
 <blockquote>
 <p><strong>string</strong>: <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>string</code>&gt; = <code>stringValidator</code></p>
@@ -82,24 +197,60 @@
 <blockquote>
 <p><strong>stringLength</strong>: (<code>minimum</code>, <code>maximum</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>string</code>&gt;</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-4">Parameters<a href="#parameters-4" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-11">Parameters<a href="#parameters-11" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="minimum-2">minimum<a href="#minimum-2" class="hash-link" aria-label="Direct link to minimum" title="Direct link to minimum" translate="no">​</a></h5>
 <p><code>number</code></p>
 <h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="maximum-2">maximum<a href="#maximum-2" class="hash-link" aria-label="Direct link to maximum" title="Direct link to maximum" translate="no">​</a></h5>
 <p><code>number</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-4">Returns<a href="#returns-4" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-11">Returns<a href="#returns-11" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
 <p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>string</code>&gt;</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tuple">tuple<a href="#tuple" class="hash-link" aria-label="Direct link to tuple" title="Direct link to tuple" translate="no">​</a></h3>
 <blockquote>
-<p><strong>tuple</strong>: &lt;<code>TValidators</code>&gt;(...<code>items</code>) =&gt; <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TupleOutput</code>&lt;<code>TValidators</code>&gt;&gt;</p>
+<p><strong>tuple</strong>: {&lt;<code>TValidators</code>&gt;(...<code>items</code>): <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TupleOutput</code>&lt;<code>TValidators</code>&gt;&gt;; &lt;<code>TValidators</code>&gt;(...<code>items</code>): <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>OptionalTupleOutput</code>&lt;<code>TValidators</code>, []&gt;&gt;; }</p>
 </blockquote>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-2">Type Parameters<a href="#type-parameters-2" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
-<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalidators">TValidators<a href="#tvalidators" class="hash-link" aria-label="Direct link to TValidators" title="Direct link to TValidators" translate="no">​</a></h5>
-<p><code>TValidators</code> <em>extends</em> readonly <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>unknown</code>&gt;[]</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-5">Parameters<a href="#parameters-5" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
-<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="items">items<a href="#items" class="hash-link" aria-label="Direct link to items" title="Direct link to items" translate="no">​</a></h5>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="call-signature">Call Signature<a href="#call-signature" class="hash-link" aria-label="Direct link to Call Signature" title="Direct link to Call Signature" translate="no">​</a></h4>
+<blockquote>
+<p>&lt;<code>TValidators</code>&gt;(...<code>items</code>): <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TupleOutput</code>&lt;<code>TValidators</code>&gt;&gt;</p>
+</blockquote>
+<p>Accepts exactly these arguments. Optional ones at the end may be missing, but none in between.</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-9">Type Parameters<a href="#type-parameters-9" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalidators">TValidators<a href="#tvalidators" class="hash-link" aria-label="Direct link to TValidators" title="Direct link to TValidators" translate="no">​</a></h6>
+<p><code>TValidators</code> <em>extends</em> readonly <code>RequiredValidator</code>[]</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-12">Parameters<a href="#parameters-12" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="items">items<a href="#items" class="hash-link" aria-label="Direct link to items" title="Direct link to items" translate="no">​</a></h6>
 <p>...<code>TValidators</code></p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-5">Returns<a href="#returns-5" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
-<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TupleOutput</code>&lt;<code>TValidators</code>&gt;&gt;</p></div></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--prev" href="/ROFRAME-DOCS/api/Core/variables/RoFrame/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">RoFrame</div></div></div></a><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--next" href="/ROFRAME-DOCS/api/Core/functions/Component/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Component</div></div></div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#type-declaration" class="table-of-contents__link toc-highlight">Type Declaration</a><ul><li><a href="#boolean" class="table-of-contents__link toc-highlight">boolean</a></li><li><a href="#custom" class="table-of-contents__link toc-highlight">custom</a></li><li><a href="#integerrange" class="table-of-contents__link toc-highlight">integerRange</a></li><li><a href="#literal" class="table-of-contents__link toc-highlight">literal</a></li><li><a href="#number" class="table-of-contents__link toc-highlight">number</a></li><li><a href="#numberrange" class="table-of-contents__link toc-highlight">numberRange</a></li><li><a href="#string" class="table-of-contents__link toc-highlight">string</a></li><li><a href="#stringlength" class="table-of-contents__link toc-highlight">stringLength</a></li><li><a href="#tuple" class="table-of-contents__link toc-highlight">tuple</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">RoFrame — TypeScript-first Roblox framework</div></div></div></footer></div></div>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-12">Returns<a href="#returns-12" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>TupleOutput</code>&lt;<code>TValidators</code>&gt;&gt;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="call-signature-1">Call Signature<a href="#call-signature-1" class="hash-link" aria-label="Direct link to Call Signature" title="Direct link to Call Signature" translate="no">​</a></h4>
+<blockquote>
+<p>&lt;<code>TValidators</code>&gt;(...<code>items</code>): <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>OptionalTupleOutput</code>&lt;<code>TValidators</code>, []&gt;&gt;</p>
+</blockquote>
+<p>Accepts exactly these arguments. Optional ones at the end may be missing, but none in between.</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-10">Type Parameters<a href="#type-parameters-10" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalidators-1">TValidators<a href="#tvalidators-1" class="hash-link" aria-label="Direct link to TValidators" title="Direct link to TValidators" translate="no">​</a></h6>
+<p><code>TValidators</code> <em>extends</em> readonly <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>unknown</code>&gt;[]</p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-13">Parameters<a href="#parameters-13" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="items-1">items<a href="#items-1" class="hash-link" aria-label="Direct link to items" title="Direct link to items" translate="no">​</a></h6>
+<p>...<code>TValidators</code></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-13">Returns<a href="#returns-13" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h5>
+<p><a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>OptionalTupleOutput</code>&lt;<code>TValidators</code>, []&gt;&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="union">union<a href="#union" class="hash-link" aria-label="Direct link to union" title="Direct link to union" translate="no">​</a></h3>
+<blockquote>
+<p><strong>union</strong>: &lt;<code>TValidators</code>&gt;(...<code>validators</code>) =&gt; <code>UnionOutput</code>&lt;<code>TValidators</code>[<code>number</code>]&gt;</p>
+</blockquote>
+<p>Accepts what one of the validators accepts. The first match wins.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="type-parameters-11">Type Parameters<a href="#type-parameters-11" class="hash-link" aria-label="Direct link to Type Parameters" title="Direct link to Type Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="tvalidators-2">TValidators<a href="#tvalidators-2" class="hash-link" aria-label="Direct link to TValidators" title="Direct link to TValidators" translate="no">​</a></h5>
+<p><code>TValidators</code> <em>extends</em> readonly <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>unknown</code>&gt;[]</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters-14">Parameters<a href="#parameters-14" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h4>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="validators">validators<a href="#validators" class="hash-link" aria-label="Direct link to validators" title="Direct link to validators" translate="no">​</a></h5>
+<p>...<code>TValidators</code></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="returns-14">Returns<a href="#returns-14" class="hash-link" aria-label="Direct link to Returns" title="Direct link to Returns" translate="no">​</a></h4>
+<p><code>UnionOutput</code>&lt;<code>TValidators</code>[<code>number</code>]&gt;</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="vector3">vector3<a href="#vector3" class="hash-link" aria-label="Direct link to vector3" title="Direct link to vector3" translate="no">​</a></h3>
+<blockquote>
+<p><strong>vector3</strong>: <a class="" href="/ROFRAME-DOCS/api/Core/interfaces/Validator/"><code>Validator</code></a>&lt;<code>Vector3</code>&gt;</p>
+</blockquote>
+<p>Accepts a <code>Vector3</code> whose components are all finite.</p></div></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--prev" href="/ROFRAME-DOCS/api/Core/variables/RoFrame/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">RoFrame</div></div></div></a><a class="pagination-nav__link docs-cartoon-pagination pagination-nav__link--next" href="/ROFRAME-DOCS/api/Core/functions/Component/"><div class="cui-node cui-frame-face docs-cartoon-page-card" data-cui-node="view" data-cui-name="FrameFace" style="position:relative;box-sizing:border-box;flex-shrink:0;margin:0;padding:20px;padding-bottom:20px;border:0;min-width:0;min-height:0;width:calc(100% + 0px);height:100%;left:0;top:0;pointer-events:auto;background:rgba(43,79,117,1);border-radius:22px;box-shadow:0 0 0 3px rgba(12,27,47,1);transform-origin:50% 50%;display:block;flex-direction:column"><div style="position:relative;width:100%;height:auto;min-width:0;display:block;flex-direction:column"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Component</div></div></div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#type-declaration" class="table-of-contents__link toc-highlight">Type Declaration</a><ul><li><a href="#array" class="table-of-contents__link toc-highlight">array</a></li><li><a href="#boolean" class="table-of-contents__link toc-highlight">boolean</a></li><li><a href="#cframe" class="table-of-contents__link toc-highlight">cframe</a></li><li><a href="#custom" class="table-of-contents__link toc-highlight">custom</a></li><li><a href="#enumitem" class="table-of-contents__link toc-highlight">enumItem</a></li><li><a href="#instance" class="table-of-contents__link toc-highlight">instance</a></li><li><a href="#integerrange" class="table-of-contents__link toc-highlight">integerRange</a></li><li><a href="#literal" class="table-of-contents__link toc-highlight">literal</a></li><li><a href="#maxbytes" class="table-of-contents__link toc-highlight">maxBytes</a></li><li><a href="#number" class="table-of-contents__link toc-highlight">number</a></li><li><a href="#numberrange" class="table-of-contents__link toc-highlight">numberRange</a></li><li><a href="#object" class="table-of-contents__link toc-highlight">object</a></li><li><a href="#optional" class="table-of-contents__link toc-highlight">optional</a></li><li><a href="#record" class="table-of-contents__link toc-highlight">record</a></li><li><a href="#string" class="table-of-contents__link toc-highlight">string</a></li><li><a href="#stringlength" class="table-of-contents__link toc-highlight">stringLength</a></li><li><a href="#tuple" class="table-of-contents__link toc-highlight">tuple</a></li><li><a href="#union" class="table-of-contents__link toc-highlight">union</a></li><li><a href="#vector3" class="table-of-contents__link toc-highlight">vector3</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">RoFrame — TypeScript-first Roblox framework</div></div></div></footer></div></div>
 </body>
 </html>
